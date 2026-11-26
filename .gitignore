@@ -1,0 +1,8 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Betriebssystem
+.DS_Store
+Thumbs.db

@@ -2,7 +2,7 @@
 
 **Gruppe:** CHARLIE (Hassan Alayan, Fatlind Useini, Kay Jezek, Cédric Caviezel)
 **Repository:** prwr-pa2-charlie
-**Stand:** 12. November 2026
+**Stand:** 12. November 2026 (Kontextquellen BWO ergänzt am 26. November 2026)
 
 ## 1. Ausgangslage und Problemstellung
 
@@ -17,6 +17,15 @@ sind die Wohnkosten (Mietpreise) und die Rentenhöhe. Erklären die
 Wohnkosten die Unterschiede besser als die Rentenhöhe, spricht das für
 regional angepasste Massnahmen (z. B. bei den Mietzinsmaxima der EL)
 statt einer pauschalen Rentenerhöhung.
+
+Dass die Wohnkosten eine wichtige Rolle spielen, zeigen auch Arbeiten des
+Bundesamts für Wohnungswesen (BWO): Gemäss einer Studie im Auftrag des
+BWO entfiel 2018 bei EL-Beziehenden, die zu Hause und nicht im Heim
+wohnen, schätzungsweise rund ein Drittel (33,9 Prozent) der EL-Ausgaben
+auf die Miete. Je städtischer die Gemeinde, desto höher war dieser
+Anteil. Laut dem Wohnungsmarkt-Monitor des BWO ist die Lage 2024 vor
+allem für den unteren Mittelstand und einkommensschwache Haushalte
+angespannt.
 
 ## 2. Zielsetzung und Fragestellung
 
@@ -189,6 +198,16 @@ erledigt, damit die nachfolgenden Arbeitspakete nicht blockiert werden.
    Ergänzungsleistungen zur AHV und IV 2025* (Kontext).
    https://www.bsv.admin.ch/de/statistik-el
    (abgerufen am 12.11.2026)
-5. Sachs, Sybille, und Andrea Hauser: *Das ABC der betriebswirtschaftlichen
+5. Ecoplan im Auftrag des Bundesamts für Wohnungswesen BWO:
+   *Bedarfsabhängige Sozialleistungen: Ausgaben im Bereich Wohnen.
+   Zusammenfassung der statistischen Analyse.* BWO, Grenchen, Dezember
+   2020 (Kontext).
+   https://www.bwo.admin.ch/dam/it/sd-web/VQyEx3on5nrn/Sozialleistungen_und_Wohnen_Zsfg_DE.pdf
+   (abgerufen am 26.11.2026)
+6. Bundesamt für Wohnungswesen BWO: *Monitor Wohnungsmarkt: Die Lage
+   auf dem Wohnungsmarkt 2024/4* (Kontext).
+   https://wohnmonitor.admin.ch/pdf/de/M2024_4.pdf
+   (abgerufen am 26.11.2026)
+7. Sachs, Sybille, und Andrea Hauser: *Das ABC der betriebswirtschaftlichen
    Forschung: Anleitung zum wissenschaftlichen Arbeiten.* Versus, 2002
    (Vorlage für den Aufbau dieser Disposition).
