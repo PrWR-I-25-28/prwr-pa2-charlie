@@ -144,11 +144,11 @@ an den Wochenenden.
 
 | AP | Arbeitspaket | Verantwortlich | Review durch |
 |---|---|---|---|
-| AP1 | Repo, Branches, Datenimport (`dev-datenimport`) | Hassan | Kay |
+| AP1 | Repo, Branches, Datenimport (`dev-datenimport`) | Cédric | Kay |
 | AP2 | Aufbereitung und Merge (`dev-aufbereitung`) | Fatlind | Hassan |
-| AP3 | Visualisierungen (`dev-visualisierung`) | Kay | Cédric |
-| AP4 | Auswertung und Korrelationen (`dev-auswertung`) | Cédric | Fatlind |
-| AP5 | Fazit und Grenzen der Analyse | Kay und Cédric | Hassan |
+| AP3 | Visualisierungen (`dev-visualisierung`) | Kay | Hassan |
+| AP4 | Auswertung und Korrelationen (`dev-auswertung`) | Hassan | Fatlind |
+| AP5 | Fazit und Grenzen der Analyse | Kay und Cédric | Fatlind |
 | AP6 | Quellenverzeichnis, Notebook-Endkontrolle, PR `dev` → `main`, Tag `abgabe` | Hassan | Fatlind |
 | AP7 | Präsentation (10 Min.), alle präsentieren einen Teil | alle | – |
 
