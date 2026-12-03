@@ -2,7 +2,7 @@
 
 **Gruppe:** CHARLIE (Hassan Alayan, Fatlind Useini, Kay Jezek, Cédric Caviezel)
 **Repository:** prwr-pa2-charlie
-**Stand:** 12. November 2026 (Kontextquellen BWO ergänzt am 26. November 2026)
+**Stand:** 12. November 2026 (Kontextquellen BWO ergänzt am 26. November 2026, Terminplan angepasst am 3. Dezember 2026)
 
 ## 1. Ausgangslage und Problemstellung
 
@@ -166,9 +166,9 @@ an den Wochenenden.
 | Datum | Was | Wer |
 |---|---|---|
 | Do 12.11. | Disposition abgeben (Tag `disposition`), Repo und Collaborators eingerichtet | alle |
-| Do 20.11. | AP1 Datenimport, PR nach `dev` zur Review | Hassan (alle laden die Daten und prüfen die Struktur) |
+| Do 20.11. | AP1 Datenimport, PR nach `dev` zur Review | Cédric (alle laden die Daten und prüfen die Struktur) |
 | Do 26.11. | AP2 Aufbereitung und Merge, PR nach `dev` | Fatlind |
-| Do 3.12. | AP3 Visualisierung und AP4 Auswertung parallel | Kay, Cédric |
+| Do 3.12. | AP3 Visualisierung und AP4 Auswertung parallel | Kay, Hassan |
 | Sa/So 5./6.12. | Reserve: offene Punkte, AP5 Fazit und Grenzen | Kay, Cédric |
 | Mo 7.12.–Mi 9.12. | AP6 Endkontrolle, Quellen, PR `dev` → `main` (nicht mergen), Tag `abgabe` | Hassan, Fatlind |
 | **Do 10.12.** | **Abgabe bis 23:59 Uhr** (Puffer-Lektion für letzte Korrekturen) | alle |
